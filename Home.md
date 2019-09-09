@@ -1,8 +1,8 @@
-Welcome to the scoop wiki!
+Welcome to the scoop wiki my Yelp clone!
 
 # Scoop Design Document
 
-[Scoop Heroku]()
+[Scoop Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
