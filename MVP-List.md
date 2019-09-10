@@ -19,7 +19,17 @@ scoop is a Yelp clone, it is an application that allows users to search for busi
 **5. Review Ratings**
 * Users can rate the usefulness of the reviews
 
-**6. Search**
+**6. Search / Filters**
 * Users can search for a company
+* Users can search for a company with selected filters
 
-**7. A production README**
+**7. Map**
+* Users can view the location of the company on a map
+
+**8. A production README**
+
+**Bonus**
+   ---
+* Mark reviews funny, cool, useful etc.
+* Profile
+* Friends
