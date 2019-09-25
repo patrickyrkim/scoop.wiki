@@ -23,18 +23,18 @@
 
 ***
 
-* `/companies`
-  * `CompanyIndex`
-  * `CompanyIndexItem`
-* `/companies/new`
-  * `CompanyForm`
-* `/companies/:companyId`
-  * `CompanyShow`
+* `/businesses`
+  * `BusinessIndex`
+  * `BusinessIndexItem`
+* `/businesses/new`
+  * `BusinessForm`
+* `/businesses/:businessId`
+  * `BusinessShow`
     * `ReviewIndex`
     * `ReviewIndexItem`
-* `/companies/:companyId/review/new`
+* `/businesses/:businessId/review/new`
   * `ReviewForm`
-* `/companies/:companyId/review/edit`
+* `/businesses/:businessId/review/edit`
   * `ReviewForm`
 
 
