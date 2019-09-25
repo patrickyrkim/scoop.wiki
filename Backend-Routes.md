@@ -16,15 +16,15 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-`companies`
+`businesses`
 
-* `GET /api/companies` - shows all the companies
-* `GET /api/companies/:id` - shows a company
-* `POST /api/companies` - creates a company
+* `GET /api/businesses` - shows all the businesses
+* `GET /api/businesses/:id` - shows a business
+* `POST /api/businesses` - creates a business
 
 `reviews`
 
-* `GET /api/companies/:company_id/reviews` - shows all the reviews for a specific company
-* `POST /api/companies/:company_id/reviews` - creates a review
-* `PATCH /api/companies/:company_id/reviews/:review_id` - edits a review
-* `DELETE /api/companies/:company_id/reviews/:review_id` - removes a review
+* `GET /api/businesses/:business_id/reviews` - shows all the reviews for a specific business
+* `POST /api/businesses/:business_id/reviews` - creates a review
+* `PATCH /api/businesses/:business_id/reviews/:review_id` - edits a review
+* `DELETE /api/businesses/:business_id/reviews/:review_id` - removes a review
