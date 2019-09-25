@@ -7,21 +7,21 @@ scoop is a Yelp clone, it is an application that allows users to search for busi
 * Users can't use certain features without logging in (creating or reserving listings)
 * Users that have not stayed at a place cannot review that place (this potentially belongs in
 
-**3. Companies**
-* All companies are publicly viewable, with an index page and show page
-* Users can view details about specific companies
-* Users can write reviews for the companies
+**3. Businesses**
+* All businesses are publicly viewable, with an index page and show page
+* Users can view details about specific businesses
+* Users can write reviews for the businesses
 
 **4. Reviews**
-* Users can create/update/delete reviews they wrote for companies they have visited
-* Reviews are publicly viewable on a company's show page
+* Users can create/update/delete reviews they wrote for businesses they have visited
+* Reviews are publicly viewable on a business's show page
 
 **5. Review Ratings**
 * Users can rate the usefulness of the reviews
 
 **6. Search / Filters**
-* Users can search for a company
-* Users can search for a company with selected filters
+* Users can search for a business
+* Users can search for a business with selected filters
 
 **7. Map**
 * Users can view the location of the company on a map
