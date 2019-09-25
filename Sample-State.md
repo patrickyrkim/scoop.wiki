@@ -6,16 +6,18 @@
         id: 1,
         firstName: "Mickey",
         lastName: "Mouse",
+        email: "mickey@email.com",
         reviewId: [1]
       },
       2: {
         id: 2,
         firstName: "Donald",
         lastName: "Duck",
+        email: "donald@email.com",
         reviewId: [2]
       },
     },
-    companies: {
+    businesses: {
       1: {
         id: 1,
         name: "Salt & Straw",
@@ -57,7 +59,7 @@
         body: "This place uses fresh local ingredients",
         rating: 5,
         authorId: 2,
-        companyId: 1,
+        businessId: 1,
         reviewRatingsId: []
       },
       2: {
@@ -65,7 +67,7 @@
         body: "They serve both ice cream and food here",
         rating: 4,
         authorId: 1,
-        companyId: 2,
+        businessId: 2,
         reviewRatingsId: []
       }
     },
