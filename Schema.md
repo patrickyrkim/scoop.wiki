@@ -6,12 +6,7 @@
 | first_name | string | not null |
 | last_name | string | not null |
 | email | string | not null |
-| friends | integer | not null |
-| reviews | integer | not null |
-| photos | integer | not null |
-| location | string | not null |
 | created_at | datetime | not null |
-| about_me | string | not null |
 | password_digest | string | not null |
 | session_token | string | not null, unique |
 
@@ -21,16 +16,19 @@
 
 ***
 
-`companies`
+`businesses`
 ---
 | Column Name  | Data Type | Detail |
 | --- | --- | --- |
 | id  | integer  | not null, primary key |
-| name  | string  | not null |
-| address  | string  | not null |
+| name | string  | not null |
+| address | string  | not null |
+| city | string  | not null |
+| state | string  | not null |
+| integer | string  | not null |
 | website | string | not null |
 | description  | string  | not null |
-| phone_number | integer | not null |
+| phone_number | string | not null |
 | price_range | string | not null |
 | credit_card | string | not null |
 | parking | string | not null |
@@ -39,8 +37,11 @@
 | category | string | not null |
 | open_time | string | not null |
 | close_time | string | not null |
+| rating | integer  | not null |
+| lat | string  | not null |
+| lng | string  | not null |
 
-* `companies` has_many `reviews`
+* `businesses` has_many `reviews`
 
 ***
 
@@ -50,19 +51,20 @@
 | --- | --- | --- |
 | id  | integer  | not null, primary key |
 | author_id | integer  | not null, foreign key |
-| company_id | integer  | not null, foreign key |
+| business_id | integer  | not null, foreign key |
 | rating | integer  | not null |
 | body | string | not null |
 | created_at | datetime | not null |
 
 * `author_id` references `user`
-* `company_id` references `company`
+* `business_id` references `business`
 * index on `author_id`
 * `reviews` belongs_to `users`
-* `reviews` belongs_to `companies`
+* `reviews` belongs_to `businesses`
 
 ***
-
+**BONUS**
+---
 `review_ratings`
 ---
 | Column Name  | Data Type | Detail |
